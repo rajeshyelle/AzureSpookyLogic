@@ -57,8 +57,7 @@ public async Task<IActionResult> Register(
     try
     {
         // Get Azure Logic App URL
-        string? logicAppUrl =
-            _configuration["LogicApp:Url"];
+        string? logicAppUrl = "https://prod-92.eastus.logic.azure.com:443/workflows/5fba684abe944bc6a8001206c02f09a9/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=HmOzL2Fj4kLAZmUgDZYSTF7tH_DVZgMpMJzax4rRLjM";
 
         if (string.IsNullOrWhiteSpace(logicAppUrl))
         {
